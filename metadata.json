@@ -1,0 +1,6 @@
+{
+  "name": "Lowkey",
+  "description": "A sleek, secure data compliance and leak monitoring platform with dark glassmorphism and glowing green highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

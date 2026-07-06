@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "report_id": "BED230",
+        "timestamp": "2026-07-05 22:53:53",
+        "month": "July",
+        "year": "2026",
+        "auditor": "Lowkey Central Sensor Agent"
+    },
+    "stats": {
+        "total_monitored_devices": 2,
+        "total_logged_incidents": 2,
+        "active_critical_risks": 2,
+        "active_high_risks": 0,
+        "dispatched_alerts": 2,
+        "group_risk_scores": {
+            "Engineering": 50
+        },
+        "cross_device_vulnerabilities_found": 0
+    },
+    "incidents": [
+        {
+            "uuid": "LK-A59F",
+            "timestamp": "2026-07-05 22:53:52",
+            "file_name": "credentials.env",
+            "file_type": "ENV",
+            "severity": "Critical",
+            "finding_type": "credential_exposure",
+            "status": "Unresolved",
+            "department": "Engineering",
+            "device": "LK-TEST-AGENT"
+        },
+        {
+            "uuid": "LK-C46A",
+            "timestamp": "2026-07-05 22:48:56",
+            "file_name": "test.env",
+            "file_type": "ENV",
+            "severity": "Critical",
+            "finding_type": "protocol_breach",
+            "status": "Unresolved",
+            "department": "Engineering",
+            "device": "LK-DEV-08D4"
+        }
+    ]
+}
